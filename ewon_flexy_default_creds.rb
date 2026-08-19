@@ -30,7 +30,7 @@ class MetasploitModule < Msf::Auxiliary
           Successful logins are stored in the Metasploit database for use by
           post-exploitation modules.
         },
-        'Author'      => ['<your-handle>'],
+        'Author'      => ['Shmilowitz'],
         'License'     => MSF_LICENSE,
         'References'  => [
           ['CVE', '2024-7755'],
