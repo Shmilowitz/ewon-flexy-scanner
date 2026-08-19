@@ -12,7 +12,7 @@ this is submitted as a PR to `rapid7/metasploit-framework`.
 
 ## Background
 
-This scanner was inspired by CVE-2024-7755, which highlights that Ewon Flexy devices
+This scanner was inspired by CVE-2024-7755(reported to CISA by Anurag Chevendra, Parul Sindhwad, and Dr. Faruk Kazi (CoE-CNDS Lab, VJTI Mumbai)), which highlights that Ewon Flexy devices
 transmit credentials via HTTP Basic Auth (base64). Default credentials make that
 exposure trivially exploitable, which is what this module detects. A related advisory,
 CVE-2025-0432 (ICSA-25-023-06), covers the same credential-exposure theme on the same
